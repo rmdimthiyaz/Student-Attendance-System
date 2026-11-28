@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AttendPro - Student Attendance System</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="app" id="app">
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">
+      <i class="fa-solid fa-clipboard-check"></i>
+      <span>Attend<span class="green">Pro</span></span>
+    </div>
+
+    <div class="nav-label">MAIN MENU</div>
+    <button class="nav-item active" data-page="dashboard"><i class="fa-solid fa-house"></i> Dashboard</button>
+    <button class="nav-item" data-page="students"><i class="fa-solid fa-users"></i> Students</button>
+    <button class="nav-item" data-page="classes"><i class="fa-solid fa-school"></i> Classes</button>
+    <button class="nav-item" data-page="attendance"><i class="fa-solid fa-calendar-check"></i> Daily Attendance</button>
+    <button class="nav-item" data-page="reports"><i class="fa-solid fa-chart-column"></i> Reports</button>
+    <button class="nav-item" data-page="history"><i class="fa-solid fa-clock-rotate-left"></i> Student History</button>
+    <button class="nav-item" data-page="leaves"><i class="fa-solid fa-envelope"></i> Leave Management</button>
+    <button class="nav-item" data-page="analytics"><i class="fa-solid fa-chart-line"></i> Analytics</button>
+
+    <div class="sidebar-bottom">
+      <button class="nav-item" id="darkToggle"><i class="fa-solid fa-moon"></i> Dark Mode</button>
+      <button class="nav-item" id="logoutBtn"><i class="fa-solid fa-right-from-bracket"></i> Logout</button>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <button id="menuToggle" class="icon-btn"><i class="fa-solid fa-bars"></i></button>
+      <div>
+        <h2 id="pageTitle">Dashboard</h2>
+        <p class="subtitle">Welcome to your attendance management portal</p>
+      </div>
+      <div class="top-right">
+        <span class="date" id="todayDate"></span>
+        <div class="avatar" id="userAvatar">A</div>
+      </div>
+    </header>
+
+    <section class="content" id="pageContent"></section>
+  </main>
+</div>
+
+<!-- Modal -->
+<div class="modal-overlay" id="modal">
+  <div class="modal" id="modalBody"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
